@@ -1,0 +1,71 @@
+fieldset {
+  background-color: rgb(73, 68, 68);
+}
+
+legend {
+  background-color: whitesmoke;
+  color: rgb(9, 9, 9);
+  padding: 5px 10px;
+}
+
+input {
+  margin: 10px;
+}
+body {
+ color: beige;
+ background-color: black;
+ text-align: left;
+}
+ul{
+    align-items: center;
+}
+legend:hover {
+  background-color: rgb(242, 134, 71);
+  font-size: 18px;
+}
+.hov:hover {
+  font-size: 20px;
+}
+html {
+  scroll-behavior: smooth;
+}
+header{
+ text-align: right;
+
+}
+.p:hover{
+   font-size: 30px;
+}
+.as:hover{
+   font-size: 25px;
+}
+.ss:hover{
+   font-size: 27px;
+}
+.instagram{
+  text-align: center;
+}
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: rgb(73, 68, 68);
+  border: 1px;
+}
+
+ul li {
+  float: left;
+}
+
+ul li a {
+  display: block;
+  color: beige;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+ul li a:hover {
+  background-color:black;
+}
